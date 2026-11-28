@@ -1,4 +1,4 @@
-CREATE DATABASE HelpDesk_Ivanov;
+CREATE DATABASE HelpDesk;
 GO
 
 USE HelpDesk_Ivanov;
