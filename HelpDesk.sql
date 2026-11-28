@@ -1,7 +1,7 @@
 CREATE DATABASE HelpDesk;
 GO
 
-USE HelpDesk_Ivanov;
+USE HelpDesk;
 GO
 
 
