@@ -1,18 +1,9 @@
-﻿/* =====================================================================
-   Практическая работа № 9
-   База данных: HelpDesk_Ivanov  (SQL Server 2022 Express, экземпляр SQLEXPRESS)
-   Содержимое: схема (6 таблиц, PK, FK, UNIQUE, DEFAULT) + тестовые данные
-   Примечание: значения TEMP_ADMIN, TEMP_SUPPORT, TEMP_USER - учебные
-   заглушки, а не реальные пароли. Реальных паролей и токенов в файле нет.
-   ===================================================================== */
-
 CREATE DATABASE HelpDesk_Ivanov;
 GO
 
 USE HelpDesk_Ivanov;
 GO
 
-/* ---------- Таблицы ---------- */
 
 CREATE TABLE Roles
 (
@@ -81,7 +72,6 @@ CREATE TABLE Tickets
 );
 GO
 
-/* ---------- Данные ---------- */
 
 INSERT INTO Roles (Name)
 VALUES
